@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.alquraninstitute.app",
+    "sha256_cert_fingerprints": ["5A:93:C5:C0:83:09:62:47:A0:18:06:56:E6:54:D4:C4:6D:42:93:94:93:57:02:5B:CB:12:3F:0C:74:49:17:04"]
+  }
+}]
